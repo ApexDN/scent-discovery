@@ -73,8 +73,8 @@ export function EmailCapture({
             className={cn(
               "min-w-0 flex-1 rounded-full border px-5 py-3.5 text-sm outline-none transition-colors placeholder:text-ink/35 focus:border-clay",
               dark
-                ? "border-parchment/20 bg-parchment/10 text-parchment placeholder:text-parchment/40 focus:border-gold"
-                : "border-ink/15 bg-parchment/70 text-ink focus:bg-white",
+                ? "border-parchment/20 bg-parchment/10 text-parchment placeholder:text-parchment/40 focus:border-clay"
+                : "border-ink/15 bg-parchment/70 text-ink focus:bg-ink/5",
             )}
           />
           <button
@@ -82,7 +82,7 @@ export function EmailCapture({
             className={cn(
               "shrink-0 rounded-full px-5 py-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] transition-colors",
               dark
-                ? "bg-parchment text-ink hover:bg-gold"
+                ? "bg-parchment text-ink hover:bg-clay"
                 : "bg-clay text-parchment hover:bg-clay-dark",
             )}
           >

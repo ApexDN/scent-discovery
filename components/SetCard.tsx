@@ -27,7 +27,7 @@ export function SetCard({
       <div
         className="relative flex h-64 items-end justify-center overflow-hidden px-6 pb-0 pt-8"
         style={{
-          background: `radial-gradient(circle at 50% 10%, rgba(255,255,255,0.75), transparent 55%), linear-gradient(155deg, ${set.color}, #f3ebdf)`,
+          background: `radial-gradient(circle at 50% 10%, rgba(255,255,255,0.12), transparent 55%), linear-gradient(155deg, ${set.color}, #14100d)`,
         }}
       >
         <span className="absolute left-5 top-5 rounded-full border border-ink/10 bg-parchment/70 px-3 py-1.5 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-ink/65 backdrop-blur">
@@ -65,7 +65,7 @@ export function SetCard({
           {perfumes.map((perfume) => (
             <span
               key={perfume.id}
-              className="rounded-full border border-ink/10 bg-white/35 px-2.5 py-1 text-[0.62rem] text-ink/55"
+              className="rounded-full border border-ink/10 bg-ink/5 px-2.5 py-1 text-[0.62rem] text-ink/55"
             >
               {perfume.name}
             </span>

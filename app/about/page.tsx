@@ -88,10 +88,10 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="mt-14 rounded-[1.75rem] border border-ink/10 bg-ink px-7 py-9 text-parchment sm:px-10">
+      <div className="mt-14 rounded-[1.75rem] border border-ink/10 bg-cream px-7 py-9 text-ink sm:px-10">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
           <div>
-            <p className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-gold">
+            <p className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-clay">
               Start here
             </p>
             <h2 className="mt-2 font-display text-4xl font-semibold leading-[0.92]">
@@ -100,7 +100,7 @@ export default function AboutPage() {
           </div>
           <Link
             href="/quiz"
-            className="shrink-0 rounded-full bg-parchment px-6 py-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-gold"
+            className="shrink-0 rounded-full bg-ink px-6 py-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-parchment transition-colors hover:bg-clay"
           >
             Take the quiz →
           </Link>

@@ -102,7 +102,7 @@ export default function Home() {
               <p className="text-[0.6rem] text-ink/45">3 × 5 ml</p>
             </div>
 
-            <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.9),transparent_55%),linear-gradient(155deg,#e9dcc9,#f7f1e8_60%,#e6d6c1)] p-6 shadow-[0_40px_90px_-55px_rgba(33,27,22,0.65)] sm:p-8">
+            <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-[radial-gradient(circle_at_50%_0%,rgba(255,255,255,0.14),transparent_55%),linear-gradient(155deg,#2a221b,#14100d_60%,#1d1712)] p-6 shadow-[0_40px_90px_-55px_rgba(0,0,0,0.9)] sm:p-8">
               <div className="flex items-center justify-between">
                 <p className="text-[0.58rem] font-semibold uppercase tracking-[0.2em] text-ink/45">
                   The Scent Finder
@@ -139,7 +139,7 @@ export default function Home() {
                   {heroPerfumes.map((perfume) => (
                     <span
                       key={perfume.id}
-                      className="rounded-full border border-ink/10 bg-white/40 px-2.5 py-1 text-[0.58rem] text-ink/55"
+                      className="rounded-full border border-ink/10 bg-ink/5 px-2.5 py-1 text-[0.58rem] text-ink/55"
                     >
                       {perfume.name}
                     </span>
@@ -235,37 +235,37 @@ export default function Home() {
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-5 sm:px-8">
-        <div className="relative overflow-hidden rounded-[2rem] bg-ink px-6 py-12 text-parchment sm:px-10 sm:py-16 lg:px-16">
+        <div className="relative overflow-hidden rounded-[2rem] bg-cream px-6 py-12 text-ink sm:px-10 sm:py-16 lg:px-16">
           <div className="pointer-events-none absolute -right-20 -top-20 size-72 rounded-full bg-clay/20 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-1/3 size-72 rounded-full bg-sage/20 blur-3xl" />
           <div className="relative grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <div>
-              <p className="text-[0.62rem] font-semibold uppercase tracking-[0.24em] text-gold">
+              <p className="text-[0.62rem] font-semibold uppercase tracking-[0.24em] text-clay">
                 The Scent Finder
               </p>
               <h2 className="mt-3 max-w-md font-display text-5xl font-semibold leading-[0.88] sm:text-6xl">
                 Five questions. One box that makes sense.
               </h2>
-              <p className="mt-5 max-w-sm text-sm leading-7 text-parchment/60">
+              <p className="mt-5 max-w-sm text-sm leading-7 text-ink/60">
                 No “what’s your signature?” nonsense. We ask about the room,
                 the weather, and whether you want to smell like a lemon grove
                 or a candlelit library.
               </p>
               <Link
                 href="/quiz"
-                className="mt-7 inline-flex items-center gap-2 rounded-full bg-parchment px-6 py-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-gold"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-parchment transition-colors hover:bg-clay"
               >
                 Find your three <span aria-hidden="true">→</span>
               </Link>
             </div>
 
-            <div className="rounded-[1.5rem] border border-parchment/15 bg-parchment/8 p-5 backdrop-blur-sm sm:p-7">
-              <div className="flex items-center justify-between text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-parchment/40">
+            <div className="rounded-[1.5rem] border border-ink/10 bg-ink/5 p-5 backdrop-blur-sm sm:p-7">
+              <div className="flex items-center justify-between text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-ink/40">
                 <span>Question 03</span>
                 <span>3 of 5</span>
               </div>
-              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-parchment/15">
-                <div className="h-full w-3/5 rounded-full bg-gold" />
+              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-ink/10">
+                <div className="h-full w-3/5 rounded-full bg-clay" />
               </div>
               <h3 className="mt-7 font-display text-3xl font-semibold leading-[0.95]">
                 Which direction pulls you in?
@@ -281,12 +281,12 @@ export default function Home() {
                     key={label}
                     className={`rounded-xl border p-3 ${
                       index === 3
-                        ? "border-gold bg-gold/15"
-                        : "border-parchment/15 bg-parchment/5"
+                        ? "border-clay bg-clay/10"
+                        : "border-ink/10 bg-ink/5"
                     }`}
                   >
                     <p className="text-xs font-semibold">{label}</p>
-                    <p className="mt-1 text-[0.6rem] leading-4 text-parchment/45">
+                    <p className="mt-1 text-[0.6rem] leading-4 text-ink/45">
                       {copy}
                     </p>
                   </div>
@@ -360,8 +360,8 @@ export default function Home() {
                   The thing you buy after one spray at a counter. Usually.
                 </p>
               </div>
-              <div className="col-span-2 rounded-[1.5rem] border border-ink/10 bg-ink px-5 py-5 text-parchment">
-                <p className="text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-gold">
+              <div className="col-span-2 rounded-[1.5rem] border border-ink/10 bg-cream px-5 py-5 text-ink">
+                <p className="text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-clay">
                   The math
                 </p>
                 <p className="mt-2 font-display text-3xl font-semibold leading-[0.95]">

@@ -114,7 +114,7 @@ export default async function SetPage({ params }: SetPageProps) {
               {perfumes.map((perfume) => (
                 <span
                   key={perfume.id}
-                  className="rounded-full border border-ink/10 bg-white/35 px-3 py-1.5 text-[0.62rem] text-ink/55"
+                  className="rounded-full border border-ink/10 bg-ink/5 px-3 py-1.5 text-[0.62rem] text-ink/55"
                 >
                   {perfume.name}
                 </span>
@@ -125,7 +125,7 @@ export default async function SetPage({ params }: SetPageProps) {
           <div
             className="relative overflow-hidden rounded-[2rem] border border-ink/10 p-6 shadow-[0_40px_90px_-55px_rgba(33,27,22,0.55)] sm:p-8"
             style={{
-              background: `radial-gradient(circle at 50% 5%, rgba(255,255,255,0.85), transparent 55%), linear-gradient(155deg, ${set.color}, #f7f1e8 72%)`,
+              background: `radial-gradient(circle at 50% 5%, rgba(255,255,255,0.14), transparent 55%), linear-gradient(155deg, ${set.color}, #14100d 72%)`,
             }}
           >
             <div className="relative flex items-center justify-between">
@@ -185,7 +185,7 @@ export default async function SetPage({ params }: SetPageProps) {
               <div
                 className="relative flex h-52 items-end justify-center overflow-hidden px-6 pt-5"
                 style={{
-                  background: `radial-gradient(circle at 50% 8%, rgba(255,255,255,0.8), transparent 60%), linear-gradient(155deg, ${perfume.color}, #f7f1e8)`,
+                  background: `radial-gradient(circle at 50% 8%, rgba(255,255,255,0.12), transparent 60%), linear-gradient(155deg, ${perfume.color}, #14100d)`,
                 }}
               >
                 <span className="absolute left-4 top-4 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-ink/35">
@@ -246,14 +246,14 @@ export default async function SetPage({ params }: SetPageProps) {
               sample per day, keep notes, and let the drydown make the decision.
             </p>
           </div>
-          <div className="rounded-[1.5rem] border border-ink/10 bg-ink p-7 text-parchment sm:p-9">
-            <p className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-gold">
+          <div className="rounded-[1.5rem] border border-ink/10 bg-cream p-7 text-ink sm:p-9">
+            <p className="text-[0.6rem] font-semibold uppercase tracking-[0.2em] text-clay">
               How to wear it
             </p>
             <h2 className="mt-3 font-display text-4xl font-semibold leading-[0.92]">
               Start smaller than you think.
             </h2>
-            <p className="mt-4 text-sm leading-7 text-parchment/60">
+            <p className="mt-4 text-sm leading-7 text-ink/60">
               {set.howTo}
             </p>
           </div>

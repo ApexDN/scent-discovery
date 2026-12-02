@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { sets } from "@/data/catalog";
 
 const baseUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://scent-scout.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://scent-discovery-x2nv.vercel.app";
 const lastModified = new Date("2026-12-02");
 
 export default function sitemap(): MetadataRoute.Sitemap {

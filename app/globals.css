@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --parchment: #f7f1e8;
-  --cream: #efe4d3;
-  --sand: #e3d3bd;
-  --ink: #211b16;
-  --ink-soft: #4b4138;
-  --clay: #b55d3d;
-  --clay-dark: #8f452d;
-  --sage: #6f7d63;
-  --gold: #c6a05a;
-  --plum: #49313b;
+  color-scheme: dark;
+  --parchment: #080706;
+  --cream: #171310;
+  --sand: #2b241e;
+  --ink: #f4eee3;
+  --ink-soft: #b6aa9b;
+  --clay: #d4724d;
+  --clay-dark: #e79b78;
+  --sage: #9cb08a;
+  --gold: #dcbc7c;
+  --plum: #c49aa8;
   --font-cormorant: "Iowan Old Style", "Palatino Linotype", Palatino,
     "Book Antiqua", Georgia, serif;
   --font-manrope: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
@@ -81,7 +82,7 @@ button {
   flex-direction: column;
   flex-shrink: 0;
   align-items: stretch;
-  filter: drop-shadow(0 18px 18px rgba(33, 27, 22, 0.16));
+  filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.55));
 }
 
 .bottle-art-sm {
@@ -160,9 +161,9 @@ button {
   width: 70%;
   transform: translate(-50%, -50%);
   border-radius: 0.15rem;
-  background: rgba(250, 246, 238, 0.86);
+  background: rgba(250, 246, 238, 0.9);
   padding: 0.3rem 0.2rem;
-  color: var(--ink);
+  color: #241d17;
   text-align: center;
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
 }

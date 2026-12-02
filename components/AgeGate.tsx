@@ -52,12 +52,12 @@ export function AgeGate() {
   }
 
   return (
-    <div className="fixed inset-0 z-[60] grid place-items-center bg-ink/55 p-5 backdrop-blur-md">
+    <div className="fixed inset-0 z-[60] grid place-items-center bg-black/70 p-5 backdrop-blur-md">
       <div
         role="dialog"
         aria-modal="true"
         aria-labelledby="age-gate-title"
-        className="w-full max-w-md overflow-hidden rounded-[1.75rem] border border-ink/10 bg-parchment shadow-2xl"
+        className="w-full max-w-md overflow-hidden rounded-[1.75rem] border border-ink/15 bg-cream shadow-2xl"
       >
         <div className="relative overflow-hidden px-7 pb-8 pt-9 text-center">
           <div className="absolute inset-x-0 top-0 h-24 bg-[radial-gradient(circle_at_top,rgba(181,93,61,0.18),transparent_70%)]" />

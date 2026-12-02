@@ -229,7 +229,7 @@ export function ResultView() {
               ).map(([label, value]) => (
                 <span
                   key={label}
-                  className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white/35 px-3 py-1.5 text-[0.62rem] text-ink/55"
+                  className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-ink/5 px-3 py-1.5 text-[0.62rem] text-ink/55"
                 >
                   <span className="font-semibold uppercase tracking-[0.12em] text-ink/35">
                     {label}
@@ -240,7 +240,7 @@ export function ResultView() {
             </div>
           </div>
 
-          <div className="relative overflow-hidden rounded-[1.75rem] border border-ink/10 bg-[radial-gradient(circle_at_50%_10%,rgba(255,255,255,0.8),transparent_58%),linear-gradient(155deg,#efe4d3,#f7f1e8)] p-6">
+          <div className="relative overflow-hidden rounded-[1.75rem] border border-ink/10 bg-[radial-gradient(circle_at_50%_10%,rgba(255,255,255,0.13),transparent_58%),linear-gradient(155deg,#251e18,#14100d)] p-6">
             <div className="flex items-end justify-center gap-2 pb-2 pt-6">
               {picks.map((pick, index) => (
                 <BottleArt
@@ -297,7 +297,7 @@ export function ResultView() {
             </Link>
           </div>
         ) : closestSet ? (
-          <div className="mt-8 flex flex-col gap-3 rounded-2xl border border-ink/10 bg-white/35 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-8 flex flex-col gap-3 rounded-2xl border border-ink/10 bg-ink/5 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm leading-6 text-ink/65">
               Your picks are closest to the{" "}
               <span className="font-semibold text-ink">{closestSet.name}</span>{" "}
@@ -322,7 +322,7 @@ export function ResultView() {
               <div
                 className="relative flex h-56 items-end justify-center overflow-hidden px-6 pt-6"
                 style={{
-                  background: `radial-gradient(circle at 50% 10%, rgba(255,255,255,0.75), transparent 58%), linear-gradient(155deg, ${pick.fragrance.color}, #f7f1e8)`,
+                  background: `radial-gradient(circle at 50% 10%, rgba(255,255,255,0.12), transparent 58%), linear-gradient(155deg, ${pick.fragrance.color}, #14100d)`,
                 }}
               >
                 <span className="absolute left-4 top-4 rounded-full border border-ink/10 bg-parchment/80 px-2.5 py-1 text-[0.58rem] font-semibold uppercase tracking-[0.14em] text-ink/55 backdrop-blur">
@@ -428,26 +428,26 @@ export function ResultView() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col items-center justify-between gap-4 rounded-[1.5rem] border border-ink/10 bg-ink px-6 py-6 text-parchment sm:flex-row sm:px-8">
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 rounded-[1.5rem] border border-ink/10 bg-cream px-6 py-6 text-ink sm:flex-row sm:px-8">
           <div>
             <p className="font-display text-3xl font-semibold leading-[0.95]">
               Ready to test them on skin?
             </p>
-            <p className="mt-1 text-sm text-parchment/55">
+            <p className="mt-1 text-sm text-ink/55">
               Three 5 ml atomizers. Enough for several wears each.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <Link
               href="/quiz"
-              className="rounded-full border border-parchment/25 px-5 py-3 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-parchment transition-colors hover:bg-parchment/10"
+              className="rounded-full border border-ink/15 px-5 py-3 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-ink/5"
             >
               Retake quiz
             </Link>
             <button
               type="button"
               onClick={() => addItem(box)}
-              className="rounded-full bg-parchment px-5 py-3 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-ink transition-colors hover:bg-gold"
+              className="rounded-full bg-ink px-5 py-3 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-parchment transition-colors hover:bg-clay"
             >
               Add box · {formatPrice(box.price)}
             </button>

@@ -156,7 +156,7 @@ export function QuizExperience() {
                       "group flex min-h-[8.5rem] flex-col items-start rounded-2xl border p-4 text-left transition-all duration-200",
                       active
                         ? "border-clay bg-clay/8 shadow-[0_0_0_1px_rgba(181,93,61,0.25)]"
-                        : "border-ink/10 bg-white/30 hover:-translate-y-0.5 hover:border-ink/25 hover:bg-white/55",
+                        : "border-ink/10 bg-ink/5 hover:-translate-y-0.5 hover:border-ink/25 hover:bg-ink/10",
                     )}
                     aria-pressed={active}
                   >

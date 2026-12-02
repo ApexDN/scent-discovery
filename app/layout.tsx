@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { AgeGate } from "@/components/AgeGate";
 import { CartDrawer } from "@/components/CartDrawer";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -6,9 +6,14 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { CartProvider } from "@/lib/cart";
 import "./globals.css";
 
+export const viewport: Viewport = {
+  themeColor: "#080706",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://scent-scout.vercel.app",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://scent-discovery-x2nv.vercel.app",
   ),
   title: {
     default: "Scent Scout — Find your three before the full bottle",
