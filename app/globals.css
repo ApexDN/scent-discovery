@@ -1,0 +1,307 @@
+@import "tailwindcss";
+
+:root {
+  --parchment: #f7f1e8;
+  --cream: #efe4d3;
+  --sand: #e3d3bd;
+  --ink: #211b16;
+  --ink-soft: #4b4138;
+  --clay: #b55d3d;
+  --clay-dark: #8f452d;
+  --sage: #6f7d63;
+  --gold: #c6a05a;
+  --plum: #49313b;
+  --font-cormorant: "Iowan Old Style", "Palatino Linotype", Palatino,
+    "Book Antiqua", Georgia, serif;
+  --font-manrope: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+}
+
+@theme inline {
+  --color-parchment: var(--parchment);
+  --color-cream: var(--cream);
+  --color-sand: var(--sand);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-clay: var(--clay);
+  --color-clay-dark: var(--clay-dark);
+  --color-sage: var(--sage);
+  --color-gold: var(--gold);
+  --color-plum: var(--plum);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-cormorant);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: var(--font-manrope), "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--clay);
+  color: var(--parchment);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Decorative bottles ------------------------------------------------------- */
+
+.bottle-art {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: stretch;
+  filter: drop-shadow(0 18px 18px rgba(33, 27, 22, 0.16));
+}
+
+.bottle-art-sm {
+  width: 3.4rem;
+  height: 8.5rem;
+}
+
+.bottle-art-md {
+  width: 4.8rem;
+  height: 11.5rem;
+}
+
+.bottle-art-lg {
+  width: 6.4rem;
+  height: 15rem;
+}
+
+.bottle-cap {
+  height: 10%;
+  width: 38%;
+  margin-inline: auto;
+  border: 1px solid rgba(33, 27, 22, 0.15);
+  border-radius: 0.25rem 0.25rem 0.12rem 0.12rem;
+  background: linear-gradient(
+    90deg,
+    #9b7a45,
+    #e0c58a 45%,
+    #8d6b3c
+  );
+}
+
+.bottle-neck {
+  height: 8%;
+  width: 22%;
+  margin-inline: auto;
+  border-left: 1px solid rgba(33, 27, 22, 0.12);
+  border-right: 1px solid rgba(33, 27, 22, 0.12);
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.6),
+    var(--bottle-color)
+  );
+}
+
+.bottle-body {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  border: 1px solid rgba(33, 27, 22, 0.15);
+  border-radius: 38% 38% 22% 22% / 14% 14% 10% 10%;
+  background: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0.92),
+    var(--bottle-color) 35%,
+    rgba(255, 255, 255, 0.55)
+  );
+}
+
+.bottle-fill {
+  position: absolute;
+  inset: auto 8% 4% 8%;
+  height: 60%;
+  border-radius: 45% 45% 18% 18% / 10% 10% 8% 8%;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--bottle-liquid) 75%, white),
+    var(--bottle-liquid)
+  );
+  opacity: 0.92;
+}
+
+.bottle-label {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 70%;
+  transform: translate(-50%, -50%);
+  border-radius: 0.15rem;
+  background: rgba(250, 246, 238, 0.86);
+  padding: 0.3rem 0.2rem;
+  color: var(--ink);
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+}
+
+.bottle-label-brand {
+  display: block;
+  font-size: 0.38rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bottle-label-volume {
+  display: block;
+  margin-top: 0.1rem;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.bottle-gloss {
+  position: absolute;
+  top: 8%;
+  left: 12%;
+  width: 16%;
+  height: 55%;
+  transform: rotate(8deg);
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), transparent);
+}
+
+.bottle-trio {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.bottle-trio .bottle-art + .bottle-art {
+  margin-left: -0.65rem;
+}
+
+.bottle-trio-left {
+  transform: rotate(-10deg) translateY(6px);
+}
+
+.bottle-trio-center {
+  z-index: 2;
+  transform: translateY(-10px);
+}
+
+.bottle-trio-right {
+  transform: rotate(10deg) translateY(6px);
+}
+
+/* Motion ------------------------------------------------------------------ */
+
+@keyframes quiz-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quiz-enter {
+  animation: quiz-enter 0.35s ease-out both;
+}
+
+@keyframes float-note {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(8deg);
+  }
+}
+
+.thinking-notes {
+  display: inline-flex;
+  gap: 0.8rem;
+  color: var(--clay);
+  font-size: 1.6rem;
+}
+
+.thinking-notes span {
+  animation: float-note 1.6s ease-in-out infinite;
+}
+
+.thinking-notes span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.thinking-notes span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+/* Details / FAQ ----------------------------------------------------------- */
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+.faq-plus {
+  transition: transform 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

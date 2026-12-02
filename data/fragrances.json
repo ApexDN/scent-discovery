@@ -1,0 +1,542 @@
+[
+  {
+    "id": "salt-citrus",
+    "brand": "Atelier Sel",
+    "name": "Salt & Citrus",
+    "family": "fresh",
+    "familyLabel": "Fresh / Citrus",
+    "tagline": "Sea air, cold citrus, clean cedar.",
+    "description": "A bright, salt-tinged citrus that smells like a linen shirt drying in the wind. Sharp enough for the gym, polished enough for a desk.",
+    "notes": {
+      "top": "Bergamot, yuzu, sea salt",
+      "middle": "Neroli, rosemary",
+      "base": "Cedar, white musk"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 5,
+      "woody": 2,
+      "spicy": 1,
+      "intensity": 2,
+      "longevity": 3
+    },
+    "weather": ["hot", "mild"],
+    "occasions": ["gym", "office"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 145,
+    "color": "#dfe8dc",
+    "accent": "#6f7d63",
+    "liquid": "#c9d7b8"
+  },
+  {
+    "id": "green-fig",
+    "brand": "Maison Aurore",
+    "name": "Green Fig",
+    "family": "fresh",
+    "familyLabel": "Fresh / Green",
+    "tagline": "Fig leaf, bergamot, vetiver.",
+    "description": "Green, milky fig over a clean vetiver base. It feels like a garden after a haircut—leafy, crisp, quietly expensive.",
+    "notes": {
+      "top": "Fig leaf, bergamot",
+      "middle": "Coconut milk, violet leaf",
+      "base": "Vetiver, cedar"
+    },
+    "traits": {
+      "sweet": 2,
+      "fresh": 5,
+      "woody": 3,
+      "spicy": 1,
+      "intensity": 2,
+      "longevity": 3
+    },
+    "weather": ["hot", "mild"],
+    "occasions": ["office", "gym"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 165,
+    "color": "#e4e9d7",
+    "accent": "#5e6b4f",
+    "liquid": "#c5d3a9"
+  },
+  {
+    "id": "linen-no4",
+    "brand": "Studio Blanc",
+    "name": "Linen No. 4",
+    "family": "fresh",
+    "familyLabel": "Fresh / Clean",
+    "tagline": "Aldehydes, lavender, white musk.",
+    "description": "A pressed-shirt scent: cool lavender, soapy aldehydes, and a soft musk drydown. The easiest reach on a rushed morning.",
+    "notes": {
+      "top": "Aldehydes, bergamot",
+      "middle": "Lavender, iris",
+      "base": "White musk, cedar"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 5,
+      "woody": 2,
+      "spicy": 1,
+      "intensity": 1,
+      "longevity": 3
+    },
+    "weather": ["mild", "cold"],
+    "occasions": ["office", "formal"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 130,
+    "color": "#e8e6df",
+    "accent": "#7a7b73",
+    "liquid": "#d9d8cf"
+  },
+  {
+    "id": "after-rain",
+    "brand": "Nord & Co.",
+    "name": "After Rain",
+    "family": "fresh",
+    "familyLabel": "Fresh / Earthy",
+    "tagline": "Petrichor, violet leaf, moss.",
+    "description": "The smell of wet pavement and bruised leaves, softened with moss. Familiar but slightly strange—in the best way.",
+    "notes": {
+      "top": "Petrichor, violet leaf",
+      "middle": "Green tea, geranium",
+      "base": "Oakmoss, ambrette"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 4,
+      "woody": 3,
+      "spicy": 1,
+      "intensity": 2,
+      "longevity": 4
+    },
+    "weather": ["mild", "hot"],
+    "occasions": ["office", "date"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 175,
+    "color": "#d9e0dd",
+    "accent": "#52645a",
+    "liquid": "#b9c7c0"
+  },
+  {
+    "id": "white-petal",
+    "brand": "Maison Aurore",
+    "name": "White Petal",
+    "family": "floral",
+    "familyLabel": "Floral / Sheer",
+    "tagline": "Pear, jasmine, white musk.",
+    "description": "A sheer white floral with a juicy pear opening. It reads clean and friendly, never heavy.",
+    "notes": {
+      "top": "Pear, neroli",
+      "middle": "Jasmine, freesia",
+      "base": "White musk, sandalwood"
+    },
+    "traits": {
+      "sweet": 3,
+      "fresh": 3,
+      "woody": 1,
+      "spicy": 1,
+      "intensity": 2,
+      "longevity": 3
+    },
+    "weather": ["mild", "hot"],
+    "occasions": ["office", "date"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 150,
+    "color": "#f1e4e4",
+    "accent": "#a56b72",
+    "liquid": "#e8c9cd"
+  },
+  {
+    "id": "rose-ember",
+    "brand": "Nuit Noire",
+    "name": "Rose Ember",
+    "family": "floral",
+    "familyLabel": "Floral / Smoky",
+    "tagline": "Rose, saffron, amber.",
+    "description": "A rose with smoke on its breath. Saffron and amber turn a classic floral into something after-dark.",
+    "notes": {
+      "top": "Saffron, raspberry",
+      "middle": "Turkish rose, geranium",
+      "base": "Amber, patchouli"
+    },
+    "traits": {
+      "sweet": 3,
+      "fresh": 1,
+      "woody": 3,
+      "spicy": 3,
+      "intensity": 4,
+      "longevity": 5
+    },
+    "weather": ["cold", "mild"],
+    "occasions": ["date", "night"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 210,
+    "color": "#ead7d2",
+    "accent": "#8f4a48",
+    "liquid": "#c97b76"
+  },
+  {
+    "id": "orange-blossom",
+    "brand": "Atelier Sel",
+    "name": "Orange Blossom",
+    "family": "floral",
+    "familyLabel": "Floral / Solar",
+    "tagline": "Neroli, honey, cedar.",
+    "description": "Sun-warmed orange blossom with a honeyed edge and a dry cedar finish. A vacation in a travel spray.",
+    "notes": {
+      "top": "Neroli, mandarin",
+      "middle": "Orange blossom, honey",
+      "base": "Cedar, tonka"
+    },
+    "traits": {
+      "sweet": 3,
+      "fresh": 4,
+      "woody": 2,
+      "spicy": 1,
+      "intensity": 3,
+      "longevity": 3
+    },
+    "weather": ["hot", "mild"],
+    "occasions": ["date", "office"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 160,
+    "color": "#f4e3c8",
+    "accent": "#b5773c",
+    "liquid": "#e9c58f"
+  },
+  {
+    "id": "vanilla-smoke",
+    "brand": "Oud & Ember",
+    "name": "Vanilla Smoke",
+    "family": "gourmand",
+    "familyLabel": "Gourmand / Smoky",
+    "tagline": "Vanilla, tonka, incense.",
+    "description": "Not dessert—more like vanilla absolute held over incense smoke. Warm, skin-close, and a little addictive.",
+    "notes": {
+      "top": "Black pepper, bergamot",
+      "middle": "Vanilla absolute, tonka",
+      "base": "Incense, benzoin"
+    },
+    "traits": {
+      "sweet": 5,
+      "fresh": 1,
+      "woody": 4,
+      "spicy": 2,
+      "intensity": 4,
+      "longevity": 5
+    },
+    "weather": ["cold"],
+    "occasions": ["date", "night"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 225,
+    "color": "#e4d6c6",
+    "accent": "#6b4a3c",
+    "liquid": "#b98a62"
+  },
+  {
+    "id": "caramel-hour",
+    "brand": "Studio Blanc",
+    "name": "Caramel Hour",
+    "family": "gourmand",
+    "familyLabel": "Gourmand / Cozy",
+    "tagline": "Caramel, coffee, sandalwood.",
+    "description": "A soft caramel latte in fragrance form, grounded by sandalwood so it stays cozy instead of cloying.",
+    "notes": {
+      "top": "Coffee, bergamot",
+      "middle": "Caramel, orris",
+      "base": "Sandalwood, tonka"
+    },
+    "traits": {
+      "sweet": 5,
+      "fresh": 1,
+      "woody": 3,
+      "spicy": 1,
+      "intensity": 3,
+      "longevity": 4
+    },
+    "weather": ["cold"],
+    "occasions": ["date", "night"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 180,
+    "color": "#ead8c4",
+    "accent": "#9a633e",
+    "liquid": "#c28a55"
+  },
+  {
+    "id": "honeyed-fig",
+    "brand": "Maison Aurore",
+    "name": "Honeyed Fig",
+    "family": "gourmand",
+    "familyLabel": "Gourmand / Golden",
+    "tagline": "Fig, honey, almond.",
+    "description": "Ripe fig drizzled with honey and a whisper of almond. Golden, soft, and dangerously easy to wear.",
+    "notes": {
+      "top": "Fig, mandarin",
+      "middle": "Honey, almond milk",
+      "base": "Sandalwood, musk"
+    },
+    "traits": {
+      "sweet": 4,
+      "fresh": 2,
+      "woody": 2,
+      "spicy": 1,
+      "intensity": 3,
+      "longevity": 4
+    },
+    "weather": ["mild", "cold"],
+    "occasions": ["office", "date"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 170,
+    "color": "#efe1c8",
+    "accent": "#a8753f",
+    "liquid": "#d5a761"
+  },
+  {
+    "id": "cocoa-vetiver",
+    "brand": "Nord & Co.",
+    "name": "Cocoa Vetiver",
+    "family": "gourmand",
+    "familyLabel": "Gourmand / Earthy",
+    "tagline": "Cocoa, vetiver, patchouli.",
+    "description": "Dark cocoa dusted over dry vetiver. A grown-up gourmand with an earthy, almost bitter finish.",
+    "notes": {
+      "top": "Cocoa nib, pink pepper",
+      "middle": "Vetiver, iris",
+      "base": "Patchouli, tonka"
+    },
+    "traits": {
+      "sweet": 4,
+      "fresh": 1,
+      "woody": 4,
+      "spicy": 2,
+      "intensity": 4,
+      "longevity": 5
+    },
+    "weather": ["cold"],
+    "occasions": ["night", "date"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 195,
+    "color": "#d9c9bd",
+    "accent": "#4f3b34",
+    "liquid": "#8b6252"
+  },
+  {
+    "id": "oud-noir",
+    "brand": "Oud & Ember",
+    "name": "Oud Noir",
+    "family": "woody",
+    "familyLabel": "Woody / Oud",
+    "tagline": "Oud, rose, leather.",
+    "description": "A plush, smoky oud with rose and leather. One spray is a whole evening.",
+    "notes": {
+      "top": "Saffron, rose",
+      "middle": "Oud, leather",
+      "base": "Amber, patchouli"
+    },
+    "traits": {
+      "sweet": 2,
+      "fresh": 1,
+      "woody": 5,
+      "spicy": 3,
+      "intensity": 5,
+      "longevity": 5
+    },
+    "weather": ["cold", "mild"],
+    "occasions": ["date", "night", "formal"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 320,
+    "color": "#d8ccc4",
+    "accent": "#4a2f3a",
+    "liquid": "#6f4b50"
+  },
+  {
+    "id": "cedar-study",
+    "brand": "Nord & Co.",
+    "name": "Cedar Study",
+    "family": "woody",
+    "familyLabel": "Woody / Dry",
+    "tagline": "Cedar, iris, amber.",
+    "description": "Dry cedar and powdered iris, like a library with the windows open. Quiet, sharp, and reassuring.",
+    "notes": {
+      "top": "Iris, bergamot",
+      "middle": "Cedar, cardamom",
+      "base": "Amber, vetiver"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 2,
+      "woody": 5,
+      "spicy": 2,
+      "intensity": 2,
+      "longevity": 4
+    },
+    "weather": ["mild", "cold"],
+    "occasions": ["office", "formal"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 185,
+    "color": "#ded8cc",
+    "accent": "#6d5c48",
+    "liquid": "#b8a88c"
+  },
+  {
+    "id": "santal-dusk",
+    "brand": "Nuit Noire",
+    "name": "Santal Dusk",
+    "family": "woody",
+    "familyLabel": "Woody / Creamy",
+    "tagline": "Sandalwood, cardamom, musk.",
+    "description": "Creamy sandalwood wrapped in cardamom and skin musk. A soft-focus scent that sits close and lasts.",
+    "notes": {
+      "top": "Cardamom, violet",
+      "middle": "Sandalwood, orris",
+      "base": "Musk, tonka"
+    },
+    "traits": {
+      "sweet": 3,
+      "fresh": 1,
+      "woody": 5,
+      "spicy": 2,
+      "intensity": 3,
+      "longevity": 4
+    },
+    "weather": ["cold", "mild"],
+    "occasions": ["date", "night"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 240,
+    "color": "#e5d8ca",
+    "accent": "#7c5c47",
+    "liquid": "#c6a17d"
+  },
+  {
+    "id": "smoked-vetiver",
+    "brand": "Atelier Sel",
+    "name": "Smoked Vetiver",
+    "family": "woody",
+    "familyLabel": "Woody / Smoked",
+    "tagline": "Vetiver, birch, grapefruit.",
+    "description": "Grapefruit brightness over smoked vetiver and birch. Clean at the top, smoky at the base, never boring.",
+    "notes": {
+      "top": "Grapefruit, pink pepper",
+      "middle": "Vetiver, birch tar",
+      "base": "Cedar, ambrette"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 3,
+      "woody": 5,
+      "spicy": 2,
+      "intensity": 3,
+      "longevity": 4
+    },
+    "weather": ["mild", "cold"],
+    "occasions": ["office", "night"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 190,
+    "color": "#d7ddd4",
+    "accent": "#4f5f51",
+    "liquid": "#a8b9a7"
+  },
+  {
+    "id": "saffron-leather",
+    "brand": "Nuit Noire",
+    "name": "Saffron Leather",
+    "family": "spicy",
+    "familyLabel": "Spicy / Leather",
+    "tagline": "Saffron, leather, oud.",
+    "description": "A saffron-and-leather opening that dries into a smoky oud. Dress-up fragrance with a dangerous edge.",
+    "notes": {
+      "top": "Saffron, clove",
+      "middle": "Leather, rose",
+      "base": "Oud, amber"
+    },
+    "traits": {
+      "sweet": 2,
+      "fresh": 1,
+      "woody": 4,
+      "spicy": 5,
+      "intensity": 5,
+      "longevity": 5
+    },
+    "weather": ["cold"],
+    "occasions": ["formal", "night"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 340,
+    "color": "#ddcfc6",
+    "accent": "#603b36",
+    "liquid": "#8d5b4f"
+  },
+  {
+    "id": "amber-route",
+    "brand": "Oud & Ember",
+    "name": "Amber Route",
+    "family": "spicy",
+    "familyLabel": "Spicy / Amber",
+    "tagline": "Amber, cinnamon, labdanum.",
+    "description": "Golden amber with cinnamon and resin. Warm, enveloping, and built for cold-weather evenings.",
+    "notes": {
+      "top": "Cinnamon, bergamot",
+      "middle": "Amber, labdanum",
+      "base": "Benzoin, vanilla"
+    },
+    "traits": {
+      "sweet": 4,
+      "fresh": 1,
+      "woody": 3,
+      "spicy": 4,
+      "intensity": 4,
+      "longevity": 5
+    },
+    "weather": ["cold", "mild"],
+    "occasions": ["date", "formal"],
+    "vibe": ["classic"],
+    "samplePrice": 12,
+    "fullBottlePrice": 230,
+    "color": "#e6d3bb",
+    "accent": "#8b5b34",
+    "liquid": "#c6924f"
+  },
+  {
+    "id": "pepper-market",
+    "brand": "Atelier Sel",
+    "name": "Pepper Market",
+    "family": "spicy",
+    "familyLabel": "Spicy / Dry",
+    "tagline": "Pink pepper, cardamom, incense.",
+    "description": "A spark of pink pepper and cardamom over dry incense. Energizing, slightly dusty, and very wearable.",
+    "notes": {
+      "top": "Pink pepper, bergamot",
+      "middle": "Cardamom, geranium",
+      "base": "Incense, cedar"
+    },
+    "traits": {
+      "sweet": 1,
+      "fresh": 3,
+      "woody": 3,
+      "spicy": 5,
+      "intensity": 3,
+      "longevity": 4
+    },
+    "weather": ["mild", "cold"],
+    "occasions": ["office", "date"],
+    "vibe": ["adventurous"],
+    "samplePrice": 12,
+    "fullBottlePrice": 175,
+    "color": "#e2d8ce",
+    "accent": "#7a4d45",
+    "liquid": "#b87d6d"
+  }
+]
